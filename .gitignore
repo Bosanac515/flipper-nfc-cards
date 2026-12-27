@@ -1,0 +1,7 @@
+# Block card dumps by default: a real one can hold IDs or keys.
+*.nfc
+!nfc/portfolio_21[35].nfc
+!nfc/bosatek_21[35].nfc
+!nfc/linkedin_21[35].nfc
+*.rfid
+__pycache__/
